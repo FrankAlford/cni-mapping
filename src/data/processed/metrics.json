@@ -1,0 +1,848 @@
+[
+  {
+    "key": "ehtd",
+    "metroKey": "ehtd_m",
+    "category": "climate change risk",
+    "categoryLabel": "Climate",
+    "label": "Average annual number of days with maximum temperatures over 95º F (2015-2019)",
+    "source": "gridMET",
+    "format": "number"
+  },
+  {
+    "key": "cfld",
+    "metroKey": "cfld_m",
+    "category": "climate change risk",
+    "categoryLabel": "Climate",
+    "label": "Average annualized frequency of coastal flooding (various, see FEMA NRI documentation)",
+    "source": "FEMA National Risk Index",
+    "format": "number"
+  },
+  {
+    "key": "rfld",
+    "metroKey": "rfld_m",
+    "category": "climate change risk",
+    "categoryLabel": "Climate",
+    "label": "Average annualized frequency of riverine flooding (1996-2019)",
+    "source": "FEMA National Risk Index",
+    "format": "number"
+  },
+  {
+    "key": "wfir",
+    "metroKey": "wfir_m",
+    "category": "climate change risk",
+    "categoryLabel": "Climate",
+    "label": "Average annualized frequency of wildfires (2021)",
+    "source": "FEMA National Risk Index",
+    "format": "number"
+  },
+  {
+    "key": "pm25",
+    "metroKey": "pm25_m",
+    "category": "climate change risk",
+    "categoryLabel": "Climate",
+    "label": "Average PM2.5 concentration in μg/m3, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "decimal"
+  },
+  {
+    "key": "pct_dsblty",
+    "metroKey": "pct_dsblty_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Any disability among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_arthrts",
+    "metroKey": "pct_arthrts_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Arthritis among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_hrtdss",
+    "metroKey": "pct_hrtdss_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Coronary heart disease among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_asthm",
+    "metroKey": "pct_asthm_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Current asthma among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_smk",
+    "metroKey": "pct_smk_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Current cigarette smoking among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_dprssn",
+    "metroKey": "pct_dprssn_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Depression among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_dbts",
+    "metroKey": "pct_dbts_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Diagnosed diabetes among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_prhlth",
+    "metroKey": "pct_prhlth_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Fair or poor self-rated health status among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_hghbld",
+    "metroKey": "pct_hghbld_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of High blood pressure among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_physcl",
+    "metroKey": "pct_physcl_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of No leisure-time physical activity among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_obsty",
+    "metroKey": "pct_obsty_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Obesity among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_shrtslp",
+    "metroKey": "pct_shrtslp_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Short sleep duration among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_chckp",
+    "metroKey": "pct_chckp_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "% of Visits to doctor for routine checkup within the past year among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "dsblty_v",
+    "metroKey": "dsblty_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Any disability among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "arthrts_v",
+    "metroKey": "arthrts_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Arthritis among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "hrtdss_v",
+    "metroKey": "hrtdss_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Coronary heart disease among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "asthm_v",
+    "metroKey": "asthm_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Current asthma among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "smk_v",
+    "metroKey": "smk_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Current cigarette smoking among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "dprssn_v",
+    "metroKey": "dprssn_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Depression among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "dbts_v",
+    "metroKey": "dbts_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Diagnosed diabetes among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "prhlth_v",
+    "metroKey": "prhlth_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Fair or poor self-rated health status among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "hghbld_v",
+    "metroKey": "hghbld_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "High blood pressure among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "physcl_v",
+    "metroKey": "physcl_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "No leisure-time physical activity among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "o18",
+    "metroKey": "o18_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "number of adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "obsty_v",
+    "metroKey": "obsty_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Obesity among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "shrtslp_v",
+    "metroKey": "shrtslp_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Short sleep duration among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "chckp_v",
+    "metroKey": "chckp_v_m",
+    "category": "health",
+    "categoryLabel": "Health",
+    "label": "Visits to doctor for routine checkup within the past year among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "dist_trauma",
+    "metroKey": "dist_trauma_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Average distance in miles to the nearest designated trauma center, calculated using population weighted tract centroids, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "distance"
+  },
+  {
+    "key": "dist_ed",
+    "metroKey": "dist_ed_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Average distance in miles to the nearest emergency department, calculated using population weighted tract centroids, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "distance"
+  },
+  {
+    "key": "dist_alc",
+    "metroKey": "dist_alc_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Average distance in miles to the nearest hospital with alcohol and drug abuse inpatient care, calculated using population weighted tract centroids, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "distance"
+  },
+  {
+    "key": "dist_medsurg",
+    "metroKey": "dist_medsurg_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Average distance in miles to the nearest medical-surgical ICU, calculated using population weighted tract centroids, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "distance"
+  },
+  {
+    "key": "dist_obstetrics",
+    "metroKey": "dist_obstetrics_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Average distance in miles to the nearest obstetrics department, calculated using population weighted tract centroids, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "distance"
+  },
+  {
+    "key": "dist_ped_icu",
+    "metroKey": "dist_ped_icu_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Average distance in miles to the nearest pediatric ICU, calculated using population weighted tract centroids, 2019",
+    "source": "AHRQ Social Determinants of Health Database",
+    "format": "distance"
+  },
+  {
+    "key": "den_stops",
+    "metroKey": "den_stops_m",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure",
+    "label": "Transit stops per 1000 people, 2018",
+    "source": "National Neighborhood Data Archive (NaNDA)",
+    "format": "number"
+  },
+  {
+    "key": "pct_unemp",
+    "metroKey": "pct_unemp_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Civilian Labor Force Unemployed",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_fdins",
+    "metroKey": "pct_fdins_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Food insecurity in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_h",
+    "metroKey": "pct_h_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Hispanic ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_hsins",
+    "metroKey": "pct_hsins_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Housing insecurity in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_lcktrn",
+    "metroKey": "pct_lcktrn_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Lack of reliable transportation in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_a",
+    "metroKey": "pct_a_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Non-Hispanic Asian ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_b",
+    "metroKey": "pct_b_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Non-Hispanic Black ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_w",
+    "metroKey": "pct_w_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Non-Hispanic White ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_u18",
+    "metroKey": "pct_u18_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of People < 18 years ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_o65",
+    "metroKey": "pct_o65_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of People >= 65 years ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_pov",
+    "metroKey": "pct_pov_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of People in Poverty",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_hs",
+    "metroKey": "pct_hs_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of People over Age 25 with a Bachelor's Degree  ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_bach",
+    "metroKey": "pct_bach_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of People over Age 25 with a High School Degree ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_fdstmps",
+    "metroKey": "pct_fdstmps_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Received food stamps in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_rhh",
+    "metroKey": "pct_rhh_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Renter Households ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_utlty",
+    "metroKey": "pct_utlty_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Utility services shut-off threat in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "percent"
+  },
+  {
+    "key": "pct_vcn",
+    "metroKey": "pct_vcn_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Vacant Housing Units ",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_dr",
+    "metroKey": "pct_dr_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Workers who Drive to Work",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_pt",
+    "metroKey": "pct_pt_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Workers who took Public Transportation to Work",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_o1hr",
+    "metroKey": "pct_o1hr_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Workers who Travelled 60 or More Minutes to Work",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "pct_wb",
+    "metroKey": "pct_wb_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "% of Workers who Walked or Biked to Work",
+    "source": "2015-2019 ACS",
+    "format": "percent"
+  },
+  {
+    "key": "fdins_v",
+    "metroKey": "fdins_v_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "Food insecurity in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "hispa",
+    "metroKey": "hispa_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "hispanic population",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "hh",
+    "metroKey": "hh_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "households",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "hsins_v",
+    "metroKey": "hsins_v_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "Housing insecurity in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "units",
+    "metroKey": "units_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "housing units",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "lcktrn_v",
+    "metroKey": "lcktrn_v_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "Lack of reliable transportation in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "medage",
+    "metroKey": "medage_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "median age",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "medren",
+    "metroKey": "medren_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "median gross rent",
+    "source": "2015-2019 ACS",
+    "format": "currency"
+  },
+  {
+    "key": "medval",
+    "metroKey": "medval_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "median home value",
+    "source": "2015-2019 ACS",
+    "format": "currency"
+  },
+  {
+    "key": "medinc",
+    "metroKey": "medinc_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "median income",
+    "source": "2015-2019 ACS",
+    "format": "currency"
+  },
+  {
+    "key": "asian",
+    "metroKey": "asian_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "non-hispanic asisan population",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "black",
+    "metroKey": "black_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "non-hispanic black population",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "white",
+    "metroKey": "white_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "non-hispanic white population",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "pov",
+    "metroKey": "pov_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "people in poverty",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "povdtm",
+    "metroKey": "povdtm_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "people whose poverty status are determined",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "pop",
+    "metroKey": "pop_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "o65",
+    "metroKey": "o65_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population 65 years and older",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "civlab",
+    "metroKey": "civlab_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population in civilian labor force",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "unemp",
+    "metroKey": "unemp_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population in civilian labor force who are unemployed",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "o25",
+    "metroKey": "o25_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population over 25 years",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "u18",
+    "metroKey": "u18_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population under 18 years",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "bach",
+    "metroKey": "bach_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population with a bachelor's degree",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "hs",
+    "metroKey": "hs_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "population with a high school degree",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "fdstmps_v",
+    "metroKey": "fdstmps_v_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "Received food stamps in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "rhh",
+    "metroKey": "rhh_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "renter households ",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "o1hr",
+    "metroKey": "o1hr_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "travel 60 or more minutes to work",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "utlty_v",
+    "metroKey": "utlty_v_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "Utility services shut-off threat in the past 12 months among adults",
+    "source": "CDC Places 2024",
+    "format": "number"
+  },
+  {
+    "key": "vcn",
+    "metroKey": "vcn_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "vacant housing units",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "work16",
+    "metroKey": "work16_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "workers 16 years and over",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "work16nh",
+    "metroKey": "work16nh_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "workers 16 years and over who do not work from home",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "bike",
+    "metroKey": "bike_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "workers who bike to work",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "car",
+    "metroKey": "car_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "workers who drive to work",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "ptran",
+    "metroKey": "ptran_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "workers who take public transportation to work",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  },
+  {
+    "key": "walk",
+    "metroKey": "walk_m",
+    "category": "socioeconomic",
+    "categoryLabel": "Socioeconomic",
+    "label": "workers who walk to work",
+    "source": "2015-2019 ACS",
+    "format": "number"
+  }
+]

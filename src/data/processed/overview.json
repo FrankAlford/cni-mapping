@@ -1,0 +1,44 @@
+{
+  "projectCount": 36,
+  "metroCount": 32,
+  "metricCount": 94,
+  "categories": [
+    {
+      "key": "climate change risk",
+      "label": "Climate",
+      "count": 5
+    },
+    {
+      "key": "health",
+      "label": "Health",
+      "count": 27
+    },
+    {
+      "key": "infrastructure",
+      "label": "Infrastructure",
+      "count": 7
+    },
+    {
+      "key": "socioeconomic",
+      "label": "Socioeconomic",
+      "count": 55
+    }
+  ],
+  "featuredMetrics": [
+    {
+      "key": "pm25",
+      "label": "Average PM2.5 concentration in μg/m3, 2019",
+      "category": "Climate"
+    },
+    {
+      "key": "pct_asthm",
+      "label": "% of Current asthma among adults",
+      "category": "Health"
+    },
+    {
+      "key": "medinc",
+      "label": "median income",
+      "category": "Socioeconomic"
+    }
+  ]
+}
